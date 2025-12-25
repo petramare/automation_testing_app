@@ -1,0 +1,7 @@
+[
+  { "description": "Zero balance", "balance": 0 },
+  { "description": "Positive balance with decimals", "balance": 200000.52 },
+  { "description": "Negative balance small", "balance": -12345 },
+  { "description": "Negative balance large", "balance": -196000921 },
+  { "description": "Positive balance large", "balance": 298000123 }
+]
